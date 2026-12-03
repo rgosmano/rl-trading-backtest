@@ -408,3 +408,7 @@ data_live/                      prices refreshed by paper_trade.py
 ```
 
 This is a research exercise, not investment advice.
+
+## Data
+
+Price data is downloaded from Yahoo Finance on first run and cached under `data/`. It is not redistributed in this repository, so run the scripts once with an internet connection to rebuild it.
