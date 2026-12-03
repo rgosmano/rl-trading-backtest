@@ -1,0 +1,58 @@
+{
+  "period": "development",
+  "test_start": "2008-01-02",
+  "test_end": "2016-12-30",
+  "signal_lag_days": 1,
+  "cost_bps": 2.0,
+  "n_seeds": 10,
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "TIP",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "context_features": true,
+  "decision_margin_by_year": null,
+  "seed_sharpe": {
+    "mean": 0.0189581433297412,
+    "std": 0.3285672528140238,
+    "min": -0.37435838364599444,
+    "max": 0.5829117444408628
+  },
+  "seeds_beating_long_only": 0,
+  "random_strategy_sharpe": {
+    "mean": -0.11044341964312393,
+    "p5": -0.6286833870822519,
+    "p95": 0.33148147975198483
+  },
+  "rl_sharpe_vs_zero_bootstrap": {
+    "sharpe_diff": 0.24853280723309495,
+    "ci_low": -0.42282991353027954,
+    "ci_high": 0.9194353257037486,
+    "prob_not_better": 0.2316
+  },
+  "rl_vs_long_only_bootstrap": {
+    "sharpe_diff": -0.4389007173102017,
+    "ci_low": -0.9100328671319297,
+    "ci_high": 0.012524232414298278,
+    "prob_not_better": 0.9708
+  },
+  "rl_vs_momentum_bootstrap": {
+    "sharpe_diff": -0.11604429603061178,
+    "ci_low": -0.8146189197713338,
+    "ci_high": 0.6057836042199548,
+    "prob_not_better": 0.6184
+  },
+  "correlation_rl_vs_long_only": 0.7547101414463292,
+  "years_rl_positive": 5,
+  "years_rl_beat_long_only": 3,
+  "n_years": 9
+}

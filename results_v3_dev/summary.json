@@ -1,0 +1,52 @@
+{
+  "period": "development",
+  "test_start": "2008-01-02",
+  "test_end": "2016-12-30",
+  "cost_bps": 2.0,
+  "n_seeds": 30,
+  "decision_margin_by_year": {
+    "2008": 0.0,
+    "2009": 0.05,
+    "2010": 0.005,
+    "2011": 0.05,
+    "2012": 0.0,
+    "2013": 0.01,
+    "2014": 0.02,
+    "2015": 0.01,
+    "2016": 0.05
+  },
+  "seed_sharpe": {
+    "mean": -0.377455435064073,
+    "std": 0.24669800529092445,
+    "min": -0.9359212261910349,
+    "max": 0.1011546576679162
+  },
+  "seeds_with_positive_sharpe": 2,
+  "random_neutral_sharpe": {
+    "mean": -0.19248404412594236,
+    "p5": -0.7554671008130324,
+    "p95": 0.3072551482451104
+  },
+  "share_of_random_strategies_beaten": 0.285,
+  "rl_sharpe_vs_zero_bootstrap": {
+    "sharpe_diff": -0.3632885536919212,
+    "ci_low": -0.9030579604875623,
+    "ci_high": 0.1866066223550673,
+    "prob_not_better": 0.898
+  },
+  "momentum_sharpe_vs_zero_bootstrap": {
+    "sharpe_diff": 0.23131509470798994,
+    "ci_low": -0.2857374071834497,
+    "ci_high": 0.7711669529280717,
+    "prob_not_better": 0.2006
+  },
+  "rl_vs_long_only": {
+    "beta": 0.17598058473792647,
+    "alpha_annual": -0.020615553820098886,
+    "alpha_t_stat": -1.6570570920204397
+  },
+  "correlation_rl_vs_long_only": 0.24988188840831957,
+  "correlation_rl_vs_momentum": -0.16463698575956742,
+  "years_rl_positive": 3,
+  "n_years": 9
+}

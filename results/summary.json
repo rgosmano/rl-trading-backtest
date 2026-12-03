@@ -1,0 +1,29 @@
+{
+  "ticker": "SPY",
+  "signal_lag_days": 1,
+  "cost_bps": 2.0,
+  "test_start": "2006-01-03",
+  "test_end": "2025-12-30",
+  "train_years": 10,
+  "n_seeds": 10,
+  "seed_sharpe": {
+    "mean": 0.28819598393787343,
+    "std": 0.09207306006279663,
+    "min": 0.10714946877457647,
+    "max": 0.45344142699508766
+  },
+  "seeds_beating_buy_and_hold_sharpe": 0,
+  "random_strategy_sharpe": {
+    "mean": -0.018386013687315624,
+    "p5": -0.3561810487421574,
+    "p95": 0.26749609831722776
+  },
+  "ensemble_vs_buy_and_hold_bootstrap": {
+    "sharpe_diff": -0.1050135016477527,
+    "ci_low": -0.4556602912728103,
+    "ci_high": 0.22722509053950263,
+    "prob_not_better": 0.7328
+  },
+  "years_ensemble_beat_buy_and_hold": 10,
+  "n_years": 20
+}

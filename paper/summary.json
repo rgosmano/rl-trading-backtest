@@ -1,0 +1,25 @@
+{
+  "as_of_close": "2026-11-16",
+  "next_session": "2026-11-17",
+  "models_trained_on_data_through": "2025-12-30",
+  "all_sessions": {
+    "days": 219,
+    "RL agent (ensemble)": {
+      "return_over_cash": -0.0208651435324414,
+      "ann_vol": 0.06212694048047032,
+      "sharpe": -0.3595574659477836,
+      "max_drawdown": -0.0643708362362887,
+      "share_of_days_up": 0.5205479452054794
+    },
+    "Long only, equal risk": {
+      "return_over_cash": -0.01543043478290107,
+      "ann_vol": 0.06837590277709706,
+      "sharpe": -0.22761349477884987,
+      "max_drawdown": -0.05510424121056301,
+      "share_of_days_up": 0.5205479452054794
+    }
+  },
+  "live_sessions_only": {
+    "days": 0
+  }
+}

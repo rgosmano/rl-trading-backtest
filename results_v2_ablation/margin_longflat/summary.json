@@ -1,0 +1,69 @@
+{
+  "period": "development",
+  "test_start": "2008-01-02",
+  "test_end": "2016-12-30",
+  "signal_lag_days": 1,
+  "cost_bps": 2.0,
+  "n_seeds": 10,
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "TIP",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "context_features": false,
+  "allow_short": false,
+  "decision_margin_by_year": {
+    "2008": 0.1,
+    "2009": 0.0,
+    "2010": 0.05,
+    "2011": 0.05,
+    "2012": 0.05,
+    "2013": 0.0,
+    "2014": 0.05,
+    "2015": 0.01,
+    "2016": 0.2
+  },
+  "seed_sharpe": {
+    "mean": 0.5119231327427375,
+    "std": 0.11239595374323486,
+    "min": 0.31984769865805146,
+    "max": 0.6586277544528418
+  },
+  "seeds_beating_long_only": 0,
+  "random_strategy_sharpe": {
+    "mean": -0.11044341964312393,
+    "p5": -0.6286833870822519,
+    "p95": 0.33148147975198483
+  },
+  "rl_sharpe_vs_zero_bootstrap": {
+    "sharpe_diff": 0.6279590315322727,
+    "ci_low": -0.019196360955725612,
+    "ci_high": 1.2611440035745414,
+    "prob_not_better": 0.0272
+  },
+  "rl_vs_long_only_bootstrap": {
+    "sharpe_diff": -0.05947449301102392,
+    "ci_low": -0.2638494827115334,
+    "ci_high": 0.14891377394725072,
+    "prob_not_better": 0.7132
+  },
+  "rl_vs_momentum_bootstrap": {
+    "sharpe_diff": 0.263381928268566,
+    "ci_low": -0.3689435385640917,
+    "ci_high": 0.9071445964020028,
+    "prob_not_better": 0.2148
+  },
+  "correlation_rl_vs_long_only": 0.9456959086420905,
+  "years_rl_positive": 6,
+  "years_rl_beat_long_only": 3,
+  "n_years": 9
+}

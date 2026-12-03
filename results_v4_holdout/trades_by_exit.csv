@@ -1,0 +1,4 @@
+reason,trades,avg_pnl,win_rate
+closed at mean,16,0.028637998209816516,0.8125
+stop,14,-0.019361591662176374,0.0
+time limit,20,-0.0037707031426270805,0.25

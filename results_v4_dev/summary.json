@@ -1,0 +1,52 @@
+{
+  "period": "development",
+  "start": "2008-01-01",
+  "end": "2016-12-31",
+  "config": {
+    "formation": 504,
+    "refit_every": 21,
+    "p_value": 0.05,
+    "max_half_life": 63,
+    "entry_z": 2.0,
+    "exit_z": 0.0,
+    "stop_z": 4.0,
+    "max_hold": 63,
+    "signal_lag": 1,
+    "cost": 0.0002,
+    "borrow_fee": 0.005,
+    "require_cointegration": true
+  },
+  "n_pairs": 24,
+  "n_trades": 90,
+  "trade_win_rate": 0.4666666666666667,
+  "avg_trade_pnl": 0.005660695476690241,
+  "avg_trade_days": 36.46666666666667,
+  "pairs_with_positive_return": 10,
+  "pairs_traded": 20,
+  "avg_share_of_pairs_in_market": 0.0612947714660698,
+  "sharpe_vs_zero_bootstrap": {
+    "sharpe_diff": 0.2766792810491082,
+    "ci_low": -0.43253599326409836,
+    "ci_high": 0.9926008641856944,
+    "prob_not_better": 0.2362
+  },
+  "placebo_sharpe_vs_zero_bootstrap": {
+    "sharpe_diff": -0.10932371011599276,
+    "ci_low": -0.6751802929214283,
+    "ci_high": 0.46580827439183276,
+    "prob_not_better": 0.647
+  },
+  "main_vs_placebo_bootstrap": {
+    "sharpe_diff": 0.38600299116510095,
+    "ci_low": -0.4256967570193787,
+    "ci_high": 1.1914642664497133,
+    "prob_not_better": 0.1778
+  },
+  "vs_spy": {
+    "beta": 0.0025655477911671583,
+    "alpha_annual": 0.001798707312179757,
+    "alpha_t_stat": 0.7386390256574288
+  },
+  "years_positive": 5,
+  "n_years": 9
+}
