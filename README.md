@@ -1,5 +1,7 @@
 # Reinforcement learning for trading, with a backtest built to be believed
 
+**Status: work in progress.** I am still extending the backtests, so the versions and results below may change.
+
 A Double DQN trading agent written from scratch in NumPy (no ML library), and a classic
 pairs-trading study, all evaluated walk-forward against simple baselines. The project has
 four versions:
